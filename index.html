@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Result System</title>
+</head>
+<body>
+
+<h2>Setup Subjects</h2>
+<input type="number" id="subjectCount" placeholder="Number of Subjects">
+<button onclick="createSubjectInputs()">Create</button>
+<div id="subjectNames"></div>
+<button onclick="saveSubjects()">Save Subjects</button>
+
+<hr>
+
+<h2>Add Student</h2>
+<input type="text" id="roll" placeholder="Roll Number"><br><br>
+<div id="studentTable"></div>
+<button onclick="saveStudent()">Save Student</button>
+
+<hr>
+
+<h2>Check Result</h2>
+<input type="text" id="searchRoll" placeholder="Enter Roll Number">
+<button onclick="searchStudent()">Check Result</button>
+
+<div id="output"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
